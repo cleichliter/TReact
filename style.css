@@ -188,19 +188,34 @@ header .row {
 
 h1 {
   font-weight: bold;
-  text-align: center;
+  text-align: left;
   letter-spacing: 0.5px;
-  font-size: 35px;
+  font-size: 50px;
   max-width: 900px;
   margin: 0 auto;
   line-height: 1.2;
 }
 
+
+
 .purple {
   color: #6415ff;
 }
 
-p {
+.header__description {
+  width: 100%;
+  max-width: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 0 auto;
+  margin-right: 0 auto;
+  transform: translateX(-50%);
+}
+
+.header__desription h1,
+.header__description--para {
+  text-align: left;
 }
 
 .header__description--para {
@@ -208,15 +223,16 @@ p {
   margin: 20px 0;
   font-size: 20px;
   line-height: 1.5;
-  text-align: center;
+  text-align: left;
   color: #243e63;
 }
 
 .email {
-  border: rgb(229, 231, 235);
-  border-radius: 500px;
+  display: flex;
   align-items: center;
-  font-size:;
+  border: 2px solid rgb(229, 231, 235);
+  border-radius: 500px;
+  padding: 8px;
 }
 
 .email__button {
@@ -237,7 +253,13 @@ p {
   outline: none;
   background: transparent;
   flex: 1;
-  font-size: 19px;
+  font-size: 20px;
+}
+
+.header__customer {
+  margin-top: 16px;
+  padding-right: 128px;
+  opacity: 0.5;
 }
 
 /* 
