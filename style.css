@@ -292,7 +292,7 @@ FEATURES ↓
 */
 
 #features {
-  position: relative;
+  width: 100%;
 }
 
 #features .row__narrow {
@@ -332,26 +332,27 @@ FEATURES ↓
 
 .feature__para {
   margin-top: 16px;
-  font-size: 19px;
-  max-width: calc(634 / 3);
+  font-size: 16px;
+  max-width: 240px;
   color: rgb(124, 139, 161);
   line-height: 2;
   font-weight: 500;
-  width: 30%;
-  padding: 16px;
+  
 }
 
 .feature__row {
   display: flex;
   align-items: flex-start;
-  align-items: center;
+  gap: 16px;
 }
 
 .feature__img {
-  width: 40px;
-  height: 40px;
-  display: flex;
-  margin-right: 16px;
+  display: block;
+  width: 66px;
+  height: 66px;
+  padding: 20px;
+  border: 1px solid #e5e7eb;
+  border-radius: 50%;
 }
 
 
