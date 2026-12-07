@@ -299,6 +299,9 @@ FEATURES ↓
 
 .features {
   align-self: flex-start;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 56px 24px;
+  width: 100%;
 }
 
 .feature__row {
