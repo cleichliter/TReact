@@ -291,22 +291,21 @@ FEATURES ↓
 
 */
 
-
-
 #features .row__narrow {
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
-#features {
-  width: 100%;
+.features {
+  align-self: flex-start;
 }
 
 .feature__row {
   display: flex;
   align-items: flex-start;
   gap: 16px;
+  
 }
 
 .features__title {
@@ -345,10 +344,7 @@ FEATURES ↓
   color: rgb(124, 139, 161);
   line-height: 2;
   font-weight: 500;
-  
 }
-
-
 
 .feature__img {
   display: block;
@@ -358,8 +354,6 @@ FEATURES ↓
   border: 1px solid #e5e7eb;
   border-radius: 50%;
 }
-
-
 
 /* 
 
