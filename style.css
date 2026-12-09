@@ -613,8 +613,7 @@ PRICING ↓
   align-items: center;
 }
 
-.pricing__cards,
-.pricing__card {
+.pricing__cards {
   display: flex;
   justify-content: center;
   gap: 32px;
@@ -622,6 +621,10 @@ PRICING ↓
   align-items: center;
   flex-direction: column;
   
+}
+
+.pricing__card--header {
+  padding: 20px;
 }
 
 .pricing__title {
@@ -681,11 +684,13 @@ PRICING ↓
   }
 
   .pricing__card--list {
-    
+    opacity: 0.5;
   }
 
   li {
     list-style-type: none;
+    padding: 10px;
+    font-weight: 700;
   }
 
   .pricing__card--button {
@@ -696,6 +701,7 @@ PRICING ↓
     text-decoration: none;
     font-weight: 700;
     font-size: 16px;
+    border: none;
   }
 
 /* 
