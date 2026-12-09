@@ -615,11 +615,13 @@ PRICING ↓
 
 .pricing__cards,
 .pricing__card {
-  display: column;
+  display: flex;
   justify-content: center;
   gap: 32px;
   margin-top: 40px;
   align-items: center;
+  flex-direction: column;
+  
 }
 
 .pricing__title {
@@ -650,11 +652,13 @@ PRICING ↓
 }
 
 .pricing__card {
-  display: column;
+  display: flex;
   justify-content: center;
   gap: 32px;
   margin-top: 40px;
-
+  flex-direction: column;
+  padding: 20px;
+  text-align: center;
   }
 
   .pricing__card--title {
@@ -676,7 +680,23 @@ PRICING ↓
     opacity: 0.4;
   }
 
+  .pricing__card--list {
+    
+  }
 
+  li {
+    list-style-type: none;
+  }
+
+  .pricing__card--button {
+    background-color: #44c5ab;
+    color: white;
+    padding: 12px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+  }
 
 /* 
 
