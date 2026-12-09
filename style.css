@@ -542,8 +542,11 @@ VALUES ↓
 
 .value__title {
   font-size: 25px;
-  font-weight: 500;
+  font-weight: 700;
   margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
 .values__subtext {
@@ -563,6 +566,14 @@ VALUES ↓
   font-size: 16px;
 }
 
+.values__para {
+  display: flex;
+  gap: 32px;
+}
+
+.value {
+  width: 50%;
+}
 /*
 
 PRICING ↓
