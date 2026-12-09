@@ -572,7 +572,11 @@ VALUES ↓
 }
 
 .value {
-  width: 50%;
+ margin-top: 2rem;
+  margin-right: 2rem;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
 }
 
 .value__img--wrapper {
@@ -608,6 +612,71 @@ PRICING ↓
   flex-direction: column;
   align-items: center;
 }
+
+.pricing__cards,
+.pricing__card {
+  display: column;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 40px;
+  align-items: center;
+}
+
+.pricing__title {
+  font-size: 19px;
+  font-weight: 700;
+  max-width: 500px;
+  padding-bottom: 16px;
+  color: #6415ff;
+  text-align: center;
+}
+
+.pricing__subtitle {
+  font-size: 50px;
+  font-weight: 800;
+  max-width: 500px;
+  padding-bottom: 16px;
+  align-items: center;
+  text-align: center;
+}
+
+.pricing__para {
+  font-size: 19px;
+  max-width: 500px;
+  padding-bottom: 16px;
+  opacity: 0.5;
+  text-align: center;
+  
+}
+
+.pricing__card {
+  display: column;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 40px;
+
+  }
+
+  .pricing__card--title {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+
+  .pricing__card--price {
+    font-size: 50px;
+    font-weight: 800;
+    margin-bottom: 16px;
+  }
+
+  .pricing__card--duration {
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 16px;
+    opacity: 0.4;
+  }
+
+
 
 /* 
 
