@@ -669,6 +669,8 @@ PRICING ↓
   border-top: 8px solid #44c5ab; 
   flex: 1;
   max-width: 384px;
+  position: relative;
+  overflow: hidden;
   }
 
   .pricing__card--title {
@@ -722,17 +724,43 @@ PRICING ↓
     .pricing__card--buisness,
     .pricing__card--buisness * {
       color: white;
+      border: none;
+
     }
 
     .pricing__card--buisness .pricing__card--button {
-      background-color: white;
+      background: white;
       color: #6415ff;
     }
 
     .pricing__card--buisness .pricing__card--duration {
       color: white;
+      opacity: 1;
     }
 
+    .pricing__card--buisness .pricing__card--list {
+      color: white;
+      opacity: 1;
+    }
+
+    .pricing__card--enterprise .pricing__card--button {
+      color: #f7fafc;
+      background: linear-gradient(115deg,rgb(245, 101, 101) 0%,rgb(254, 178, 178) 100%);
+    }
+
+    .pricing__card--enterprise {
+      border-top: none;
+    }
+
+    .pricing__card--enterprise::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 8px;
+      background: linear-gradient(115deg, rgb(245, 101, 101) 0%, rgb(254, 178, 178) 100%);
+    }
 /* 
 
 TESTIMONIALS ↓
@@ -741,7 +769,42 @@ TESTIMONIALS ↓
 
 #testimonials .row {
   display: flex;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: space-between;
 }
+
+#testimonials .container {
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+.test__img,
+.test__para {
+  width: 50%;
+}
+
+.test__para {
+  flex-direction: column;
+  display: flex;
+  padding-left: 60px;
+}
+
+.test__header {
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  color: #6415ff;
+  font-weight: 700;
+}
+
+.test__subtitle {
+  display: flex;
+  align-items: center;
+
+}
+
 
 /* 
 
