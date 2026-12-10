@@ -844,15 +844,14 @@ TESTIMONIALS ↓
 }
 
 .test__name {
-  display: flex;
   align-items: center;
   gap: 16px;
   font-size: 20px;
 }
 
 .test__company {
-  display: flex;
   flex-direction: column;
+  opacity: 0.5;
 }
 
 .test__author {
@@ -860,6 +859,10 @@ TESTIMONIALS ↓
   align-items: center;
   gap: 16px;
   margin-top: 40px;
+}
+
+.test__arrow {
+  
 }
 
 
