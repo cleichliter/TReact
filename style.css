@@ -781,14 +781,22 @@ TESTIMONIALS ↓
 }
 
 .test__img,
-.test__para {
+.test__description {
   width: 50%;
+}
+
+.test__description {
+  padding-left: 60px;
+
 }
 
 .test__para {
   flex-direction: column;
   display: flex;
-  padding-left: 60px;
+  align-items: center;
+  padding-top: 30px;
+  opacity: 0.5;
+  width: px
 }
 
 .test__header {
@@ -797,15 +805,22 @@ TESTIMONIALS ↓
   flex-direction: column;
   color: #6415ff;
   font-weight: 700;
+  
 }
 
 .test__subtitle {
   display: flex;
   align-items: center;
-
+  font-size: 50px;
+  font-weight: 700;
 }
 
 
+.test__rating {
+ color: rgba(246, 173, 85);
+  margin-right: 2px;
+  margin-top: 4px;
+}
 /* 
 
 START / CALL TO ACTION ↓
