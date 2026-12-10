@@ -837,7 +837,6 @@ TESTIMONIALS ↓
 }
 
 .test__avatar {
-  padding-top: 40px;
   width: 64px;
   height: 64px;
   border-radius: 50%;
@@ -847,6 +846,20 @@ TESTIMONIALS ↓
 .test__name {
   display: flex;
   align-items: center;
+  gap: 16px;
+  font-size: 20px;
+}
+
+.test__company {
+  display: flex;
+  flex-direction: column;
+}
+
+.test__author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 40px;
 }
 
 
