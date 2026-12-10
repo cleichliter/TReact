@@ -619,12 +619,14 @@ PRICING ↓
   gap: 32px;
   margin-top: 40px;
   align-items: center;
-  flex-direction: column;
+  flex-direction: row;
+  
   
 }
 
 .pricing__card--header {
   padding: 20px;
+  border-bottom: 2px solid #e5e7eb;
 }
 
 .pricing__title {
@@ -662,6 +664,9 @@ PRICING ↓
   flex-direction: column;
   padding: 20px;
   text-align: center;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  border-top: 8px solid #44c5ab; 
   }
 
   .pricing__card--title {
@@ -694,7 +699,7 @@ PRICING ↓
   }
 
   .pricing__card--button {
-    background-color: #44c5ab;
+    background: linear-gradient(90deg, #38b2ac, #81e6d9);
     color: white;
     padding: 12px 32px;
     border-radius: 50px;
@@ -702,6 +707,16 @@ PRICING ↓
     font-weight: 700;
     font-size: 16px;
     border: none;
+    cursor: pointer;
+  }
+
+  .pricing__card--buisness {
+   background: linear-gradient(
+  135deg,
+  rgb(76, 81, 191) 0%,
+  rgb(102, 126, 234) 100%
+);
+     
   }
 
 /* 
