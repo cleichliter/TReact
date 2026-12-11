@@ -1135,6 +1135,14 @@ MOBILE RESPONSIVENESS ↓
   .menu__links {
     display: none;
   }
+  .pricing__cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pricing__card {
+    width: 100%;
+  }
 }
 
 @media (max-width: 768px) {
