@@ -1006,7 +1006,7 @@ footer {
 .footer__logo {
   display: flex;
   align-items: center;
-  padding-top: 100px
+
 }
 
 .footer__column--title {
@@ -1069,7 +1069,7 @@ align-items: center;
   color: white;
   text-align: center;
   line-height: 1.5;
-  align-items: center;
+  justify-content: center;
 }
 
 .footer__socials {
@@ -1090,9 +1090,12 @@ align-items: center;
   text-decoration: none;
 }
 
-.footer__bottom {
+ .footer__bottom {
+  display: flex;
   align-items: center;
-  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 100px;
+
 }
 
 .footer__copyright,
