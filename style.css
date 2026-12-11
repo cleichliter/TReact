@@ -1051,7 +1051,7 @@ footer {
 
 .footer__logo--img {
   width: 40px;
-
+align-items: center;
 }
 
 .footer__logo--title {
@@ -1062,20 +1062,21 @@ footer {
   font-weight: 900;
   margin-left: 8px;
   letter-spacing: 0.05em;
-  
+  align-items: center;
 }
 
 .footer__copyright {
   color: white;
   text-align: center;
   line-height: 1.5;
-  
+  align-items: center;
 }
 
 .footer__socials {
   display: flex;
   justify-content: flex-end;
   gap: 16px;
+  align-items: center;
 }
 
 .footer__socials a {
