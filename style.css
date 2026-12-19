@@ -1271,6 +1271,7 @@ MOBILE RESPONSIVENESS ↓
    .test__name {
     display: flex;
     flex-direction: row;
+    width: 20%
     
    }
    .test__arrows {
@@ -1311,16 +1312,20 @@ MOBILE RESPONSIVENESS ↓
     padding-left: 32px;
     line-height: 1.5;
   }
-  .header__email--btn {
-    width: 100%;
-    padding: 16px 0;
-    margin: 16px 0;
-    margin-bottom: 0px;
-    line-height: 1.5;
+  .email__input {
+    flex-direction: column;
   }
   .header__customers--title {
     font-size: 14px;
     letter-spacing: 0.05em;
+    padding-left: 130px;
+  }
+  .header__customers {
+    align-items: center;
+    
+  }
+  .header__img {
+    padding-top: 40px;
   }
   .section__title {
     font-size: 30px;
@@ -1337,6 +1342,8 @@ MOBILE RESPONSIVENESS ↓
   .feature__title {
     letter-spacing: 0.025em;
     line-height: 1;
+    align-items: center;
+    text-align: center;
   }
   .feature__text {
     margin-left: 0px;
@@ -1346,11 +1353,23 @@ MOBILE RESPONSIVENESS ↓
     margin-top: 4px;
     line-height: 2;
   }
+  .quality__title {
+    padding-top: 30px;
+  }
+  .quality__img {
+    padding-right: 20px;
+  }
+  .quality__button {
+    margin-top: 30px;
+  }
   #steps .section__title {
     margin: 16px 0 0 0;
   }
   .steps__list {
     margin-top: 48px;
+  }
+  .step__number {
+    
   }
   .btn {
     line-height: 1.5;
